@@ -2,5 +2,5 @@
   * [Objects (Notes/Obstacles)](https://github.com/Aeroluna/Heck/wiki/Objects)
   * [Events](https://github.com/Aeroluna/Heck/wiki/Events)
   * [Environment](https://github.com/Aeroluna/Heck/wiki/Environment)
+  * [Settings](https://github.com/Aeroluna/Heck/wiki/Settings)
   * [Animation](https://github.com/Aeroluna/Heck/wiki/Animation)
-  * [Deprecated (HIGHLY ILLEGAL)](https://github.com/Aeroluna/Heck/wiki/Deprecated)

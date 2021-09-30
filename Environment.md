@@ -3,7 +3,7 @@ Nothin but Chroma baby!
 Set `"PrintEnvironmentEnhancementDebug"` to true in the Chroma.json config file to print environment enhancement information to your console.
 
 ## Environment Enhancement
-*  `"_customData"` -> `"_environment"`
+*  `"_customData"` -> `"_environment"` (array)
     *  `"_id"`: (string) The ID to use when looking up the GameObject.
     *  `"_lookupMethod"`: (string) How to use the ID to search. (Regex, Exact, Contains)
     *  `"_duplicate"`: (int) How many instances of this GameObject to create. Note: this changes the scope and all the following properties will affect the duplicated objects instead.
@@ -15,6 +15,7 @@ Set `"PrintEnvironmentEnhancementDebug"` to true in the Chroma.json config file 
     *  `"_localRotation"`: `[x, y, z]` (float) Sets localRotation of GameObject.
     *  `"_track"`: (string) Adds the object to a track, allowing you to animate its `_position`, `_localPosition`, `_rotation`, and `_localRotation` through tracks. (Properties are not listed on the Animation page)
 
+All of the custom data is stored in the difficulty's json.
 Example: 
 ```json
 "_version": "2.0.0",
