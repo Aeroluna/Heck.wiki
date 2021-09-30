@@ -13,7 +13,7 @@ Example:
 {
   "_version": "2.0.0",
   "_songName": "NULCTRL MEISO FLIP",
-  . . .
+  ...
   "_difficultyBeatmapSets": [
     {
       "_beatmapCharacteristicName": "Standard",
@@ -82,12 +82,12 @@ These settings are implemented by Heck by default.
 * `"_environments"`
     * `"_overrideEnvironments"`: (bool) Enable or disable user environment.
 * `"_colors"`
-    * `"_overrideDefaultColors"`: (bool)Enable or disable user color scheme.
+    * `"_overrideDefaultColors"`: (bool) Enable or disable user color scheme.
 * `"_graphics"`
     * `"_mirrorGraphicsSettings"`: (int) 0 - 3
     * `"_mainEffectGraphicsSetting"`: (int) 0 - 1 "Bloom Post Process"
     * `"_smokeGraphicsSettings"`: (int) 0 - 1
-    * `"_burnMarkTrailsenabled"`: (bool) Hidden setting, hides burn trails left by sabers.
+    * `"_burnMarkTrailsEnabled"`: (bool) Hidden setting, hides burn trails left by sabers.
     * `"_screenDisplacementEffectsEnabled"`: (bool)
     * `"_maxShockwaveParticles"`: (int) 0 - 2
 
