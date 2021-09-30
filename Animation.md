@@ -1,6 +1,6 @@
 This one is a doozy
 
-You can find the script and map used to generate all the examples in the documentation [here](examples/documentationMap).
+You can find the script and map used to generate all the examples in the documentation [here](https://github.com/Aeroluna/NoodleExtensions/tree/master/Documentation/examples/documentationMap).
 
 ## Event Types
 - [`AnimateTrack`](#AnimateTrack)
