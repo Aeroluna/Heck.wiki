@@ -4,3 +4,4 @@
   * [Environment](https://github.com/Aeroluna/Heck/wiki/Environment)
   * [Settings](https://github.com/Aeroluna/Heck/wiki/Settings)
   * [Animation](https://github.com/Aeroluna/Heck/wiki/Animation)
+    * [Properties](https://github.com/Aeroluna/Heck/wiki/AnimationProperties)
