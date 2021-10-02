@@ -12,7 +12,7 @@ It is recommended when mapping, to use the launch argument `--verbose` in order 
 
 # CustomJSONData
 
-All of these cool features are done through [CustomJSONData](https://github.com/Aeroluna/CustomJSONData) (nothing but nerd stuff there), from the `"_customData"` field or `"_customEvents"`
+All of these cool features are done through [CustomJSONData](https://github.com/Aeroluna/CustomJSONData) (nothing but nerd stuff there), from the `_customData` field or `_customEvents`
 
 Example of `_customData`:
 ```json

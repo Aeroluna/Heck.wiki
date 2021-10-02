@@ -142,7 +142,7 @@ Point definition: `[pitch, yaw, roll, time, (optional)easing, (optional)spline]`
   "_time": 25,
   "_type": "AnimateTrack",
   "_data": {
-	"_track": "localRotationDemo",
+    "_track": "localRotationDemo",
     "_duration": 5,
     "_easing": "easeInOutExpo",
     "_localRotation": "localSpinDemoAnimateRev"
@@ -232,8 +232,8 @@ Above event results in:
     "_track": "RotationDemo",
     "_duration": 5,
     "_rotation":[
-		[0, 0, 0, 0]
-	]
+      [0, 0, 0, 0]
+    ]
   }
 }
 ```
@@ -328,7 +328,7 @@ It is possible to "disable" the jump animation when objects cannot be animated.
   "_type": 0,
   "_cutDirection": 1,
   "_customData": {
-	"_disableSpawnEffect": true,
+    "_disableSpawnEffect": true,
     "_animation": {
       "_dissolve": [
         [0, 0],
