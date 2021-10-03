@@ -43,7 +43,7 @@ When sorting your notes, sort by `_position`, not `_lineIndex` and `_lineLayer`.
 NOTE: All RGBA values are on a 0-1 scale (Not a 0-255 scale).
 
 ## Notes & Obstacles
-* `"_color"`: (float) `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified).
+* `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified).
 
 ## Notes
 * `"_disableSpawnEffect"`: (bool) Set to true and the note spawn effect will be hidden.
