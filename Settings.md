@@ -85,7 +85,7 @@ These settings are implemented by Heck by default.
     * `"_overrideDefaultColors"`: (bool) Enable or disable user color scheme.
 * `"_graphics"`
     * `"_mirrorGraphicsSettings"`: (int) 0 - 3
-    * `"_mainEffectGraphicsSetting"`: (int) 0 - 1 "Bloom Post Process"
+    * `"_mainEffectGraphicsSettings"`: (int) 0 - 1 "Bloom Post Process"
     * `"_smokeGraphicsSettings"`: (int) 0 - 1
     * `"_burnMarkTrailsEnabled"`: (bool) Hidden setting, hides burn trails left by sabers.
     * `"_screenDisplacementEffectsEnabled"`: (bool)
