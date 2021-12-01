@@ -5,3 +5,4 @@
   * [Settings](https://github.com/Aeroluna/Heck/wiki/Settings)
   * [Animation](https://github.com/Aeroluna/Heck/wiki/Animation)
     * [Properties](https://github.com/Aeroluna/Heck/wiki/AnimationProperties)
+  * [Changelog](https://github.com/Aeroluna/Heck/wiki/Changelog)
