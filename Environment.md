@@ -9,7 +9,7 @@ Set `"PrintEnvironmentEnhancementDebug"` to true in the Chroma.json config file 
     *  `"_duplicate"`: (int) How many instances of this GameObject to create. Note: this changes the scope and all the following properties will affect the duplicated objects instead.
     *  `"_active"`: (bool) When false, disables the GameObject.
     *  `"_scale"`: `[x, y, z]` (float) Sets scale of GameObject.
-    *  `"_position"`: `[x, y, z]` (float) Sets position of GameObject.
+    *  `"_position"`: `[x, y, z]` (float) Sets position of GameObject. Reminder: Position is calculated in NE units, or the width of one lane (0.6 meters).
     *  `"_localPosition"`: `[x, y, z]` (float) Sets localPosition of GameObject.
     *  `"_rotation"`: `[x, y, z]` (float) Sets rotation of GameObject.
     *  `"_localRotation"`: `[x, y, z]` (float) Sets localRotation of GameObject.
