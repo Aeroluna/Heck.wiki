@@ -7,13 +7,15 @@ You can find the script and map used to generate all the examples in the documen
 * Noodle Extensions
   - [`AssignTrackParent`](#AssignTrackParent)
   - [`AssignPlayerToTrack`](#AssignPlayerToTrack)
+* Chroma
+  - [`AssignFogTrack`](#AssignFogTrack)
 
 # Tracks
 Tracks are a powerful tool integrated by Heck that allow you to group objects together and control them.
 
 `_track` is a string property in the `_customData` of the object you want to give said track to. It can be placed on any object in the `_obstacles` or `_notes` arrays.
 
-This example will add the note to the `ExampleTrack` track. These tracks are a way of indentifying which objects that the custom events should affect.
+This example will add the note to the `ExampleTrack` track. These tracks are a way of identifying which objects that the custom events should affect.
 ```js
 "_notes": [
   {
@@ -291,3 +293,15 @@ Only transform properties animated with [`AnimateTrack`](#AnimateTrack) will inf
 This is VR, non-linear movement or any form of rotation can easily cause severe motion sickness.
 To clarify,
 ## It is very easy to make people motion sick with player tracks, please use them carefully and sparingly.
+
+## AssignFogTrack
+```js
+{
+  "_time": float, // Time in beats.
+  "_type": "AssignFogTrack",
+  "_data": {
+    "_track": string // The track you wish to assign the fog to.
+  }
+}
+```
+`AssignFogTrack` will assign the fog to the specified `_track`. You can then animate the `_attenuation`, `_offset`, `_startY`, and `_height` properties to affect the fog. [Demo](https://streamable.com/d1ztwq).
