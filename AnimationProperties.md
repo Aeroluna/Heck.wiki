@@ -12,6 +12,10 @@ Noodle Extensions
 
 Chroma
 - [`_color`](#_color)
+- [`_attenuation`](#_attenuation)
+- [`_offset`](#_offset)
+- [`_startY`](#_startY)
+- [`_height`](#_height)
 
 # _position
 `_position` may be used in both [`AnimateTrack`](#AnimateTrack) and [`AssignPathAnimation`](#AssignPathAnimation)
@@ -686,7 +690,6 @@ Above event results in:
 
 ![AssignPathDefinitePosition](media/DefinitePositionAnimateTrack.gif)
 
-
 # _time
 `_time` may be used in [`AnimateTrack`](#AnimateTrack)
 
@@ -759,3 +762,31 @@ It is highly recommended you script/automate anything involving time. This is si
 Above event results in:
 
 ![AnimateTrackTime](media/TimeIsDumb.gif)
+
+# _attenuation
+`_attenuation` may be used in [`AnimateTrack`](#AnimateTrack)
+
+`_attenuation` controls the `attenuation` property of fog. To be used in conjunction with [`AssignFogTrack`](https://github.com/Aeroluna/Heck/wiki/Animation#assignfogtrack).
+
+Point definition: `[value, time, (optional)easing]`
+
+# _offset
+`_offset` may be used in [`AnimateTrack`](#AnimateTrack)
+
+`_offset` controls the `offset` property of fog. To be used in conjunction with [`AssignFogTrack`](https://github.com/Aeroluna/Heck/wiki/Animation#assignfogtrack).
+
+Point definition: `[value, time, (optional)easing]`
+
+# _startY
+`_startY` may be used in [`AnimateTrack`](#AnimateTrack)
+
+`_startY` controls the `heightFogStartY` property of fog. To be used in conjunction with [`AssignFogTrack`](https://github.com/Aeroluna/Heck/wiki/Animation#assignfogtrack).
+
+Point definition: `[value, time, (optional)easing]`
+
+# _height
+`_height` may be used in [`AnimateTrack`](#AnimateTrack)
+
+`_height` controls the `heightFogHeight` property of fog. To be used in conjunction with [`AssignFogTrack`](https://github.com/Aeroluna/Heck/wiki/Animation#assignfogtrack).
+
+Point definition: `[value, time, (optional)easing]`

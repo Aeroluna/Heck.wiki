@@ -291,8 +291,7 @@ Only transform properties animated with [`AnimateTrack`](#AnimateTrack) will inf
 
 ### IT IS HIGHLY RECOMMENDED TO HAVE A TRACK DEDICATED TO THE PLAYER, AND NOT USE EASINGS IN MOVEMENT.
 This is VR, non-linear movement or any form of rotation can easily cause severe motion sickness.
-To clarify,
-## It is very easy to make people motion sick with player tracks, please use them carefully and sparingly.
+To clarify, it is very easy to make people motion sick with player tracks, please use them carefully and sparingly.
 
 ## AssignFogTrack
 ```js
@@ -304,4 +303,6 @@ To clarify,
   }
 }
 ```
-`AssignFogTrack` will assign the fog to the specified `_track`. You can then animate the `_attenuation`, `_offset`, `_startY`, and `_height` properties to affect the fog. [Demo](https://streamable.com/d1ztwq).
+`AssignFogTrack` will assign the fog to the specified `_track`. You can then animate the [`_attenuation`](https://github.com/Aeroluna/Heck/wiki/AnimationProperties#_attenuation), [`_offset`](https://github.com/Aeroluna/Heck/wiki/AnimationProperties#_offset), [`_startY`](https://github.com/Aeroluna/Heck/wiki/AnimationProperties#_startY), and [`_height`](https://github.com/Aeroluna/Heck/wiki/AnimationProperties#_height) properties to affect the fog. [Demo](https://streamable.com/d1ztwq).
+
+ Please do not roast me for the documentation for this event being a little lacking, its 'cause im lazy!
