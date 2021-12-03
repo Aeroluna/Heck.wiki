@@ -19,6 +19,8 @@ Example:
 * Will only apply to the single light it's attached to.
 * `"_lightID"`: (int) Causes event to only affect specified [ID](https://streamable.com/dhs31). Can be an array.
 * `"_color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified).
+* `"_easing"`: (string) Any easing from easings.net (with the addition of easeLinear and easeStep).
+* `"_lerpType"`: (string) Lerp as `HSV` or `RGB`. [ColorLerp](media/ColorLerp.png)
   
 ## Laser Speed
 * `"_lockPosition"`: (bool) Set to true and the event it is attached to will not reset laser positions.
