@@ -262,6 +262,7 @@ Chroma
   "_data": {
     "_childrenTracks": [string], // Array of tracks to parent to _parentTrack.
     "_parentTrack": string // The track you want to animate.
+    "_worldPositionStays": bool // Defaults to false if not set. See https://docs.unity3d.com/ScriptReference/Transform.SetParent.html
   }
 }
 ```
