@@ -271,6 +271,7 @@ Only transform properties animated with [`AnimateTrack`](#AnimateTrack) will inf
 - [`_position`](#_position)
 - [`_rotation`](#_rotation)
 - [`_localRotation`](#_rotation)
+- [`_scale`](#_scale)
 
 ## AssignPlayerToTrack
 ```js
