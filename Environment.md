@@ -13,7 +13,7 @@ Set `"PrintEnvironmentEnhancementDebug"` to true in the Chroma.json config file 
     *  `"_localPosition"`: `[x, y, z]` (float) Sets localPosition of GameObject.
     *  `"_rotation"`: `[x, y, z]` (float) Sets rotation of GameObject.
     *  `"_localRotation"`: `[x, y, z]` (float) Sets localRotation of GameObject.
-    *  `"_lightId"`: (int) If you are duplicating a light with id or something that contains a light with id, it will attempt to assign it to this light id.
+    *  `"_lightID"`: (int) If you are duplicating a light with id or something that contains a light with id, it will attempt to assign it to this light id.
     *  `"_track"`: (string) Adds the object to a track, allowing you to animate its `_position`, `_localPosition`, `_rotation`, and `_localRotation` through tracks. (Properties are not listed on the Animation page)
 
 All of the custom data is stored in the difficulty's json.
