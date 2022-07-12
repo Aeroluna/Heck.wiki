@@ -5,7 +5,7 @@
 ## Settable Settings
 *  `"_customData"` -> `"_settings"`
     *  `category`: The category your setting belongs to. See below for category names.
-        * `setting name`: The name of your setting. See below for setting names.
+        *  `setting name`: The name of your setting. See below for setting names.
 
 Custom data for settable settings is set in the info.dat.
 Example:
@@ -58,6 +58,8 @@ These settings are implemented by Heck by default.
     * `"_advancedHud"`: (bool)
     * `"_autoRestart"`: (bool)
     * `"_saberTrailIntensity"`: (float)
+    * `"_noteJumpDurationTypeSettings`: (Dynamic, Static)
+    * `"_noteJumpFixedDuration"`: (float)
     * `"_noteJumpStartBeatOffset"`: (float)
     * `"_hideNoteSpawnEffect"`: (bool)
     * `"_adaptiveSfx"`: (float)
@@ -95,4 +97,5 @@ These settings are implemented by Heck by default.
 * `"_chroma"`
     * `"_disableChromaEvents"`: (bool)
     * `"_disableEnvironmentEnhancements"`: (bool)
+    * `"_disableNoteColoring"`: (bool)
     * `"_forceZenModeWalls"`: (bool)

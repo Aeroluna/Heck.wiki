@@ -12,18 +12,18 @@ It is recommended when mapping, to use the launch argument `--verbose` in order 
 
 # CustomJSONData
 
-All of these cool features are done through [CustomJSONData](https://github.com/Aeroluna/CustomJSONData) (nothing but nerd stuff there), from the `_customData` field or `_customEvents`
+All of these cool features are done through [CustomJSONData](https://github.com/Aeroluna/CustomJSONData) (nothing but nerd stuff there), from the `customData` field or `customEvents`
 
-Example of `_customData`:
+Example of `customData`:
 ```json
-"_notes":[
+"colorNotes":[
   {
-    "_time": 8.0,
-    "_lineIndex": 2,
-    "_lineLayer": 0,
-    "_type": 1,
-    "_cutDirection": 1,
-    "_customData": {
+    "b": 8.0,
+    "x": 2,
+    "y": 0,
+    "c": 1,
+    "d": 1,
+    "customData": {
       "foo": 3,
       "bar": "Hello, BSMG!"
     }
@@ -32,24 +32,23 @@ Example of `_customData`:
 ```
 
 ## Custom Events
-Custom events are stored inside the `_customEvents` field of your difficulty's `_customData`.
+Custom events are stored inside the `customEvents` field of your difficulty's `customData`.
 ```js
 {
-  "_version": "2.0.0",
-  "_customData": {
-    "_customEvents": [
+  "version": "3.0.0",
+  "customData": {
+    "customEvents": [
       {
-        "_time": float,
-        "_type": string,
-        "_data": {
+        "b": float,
+        "t": string,
+        "d": {
           "foo": 1.0,
           "message": "Hello from a custom event!"
         }
       }
     ]
   },
-  "_events": [],
-  "_notes": [],
-  "_obstacles": []
+  "colorNotes": [],
+  "obstacles": []
 }
 ```
