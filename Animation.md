@@ -32,7 +32,7 @@ This example will add the note to the `ExampleTrack` track. These tracks are a w
 # Point Definitions
 Point definitions are used to describe what happens over the course of an animation, they are used **slightly differently for different properties.** They consist of a collection of points over time.
 
-Here is an example of one being defined to animate [`offsetPosition`](AnimationProperties.md/#offsetPosition): (See: [AnimateTrack](#AnimateTrack))
+Here is an example of one being defined to animate [`offsetPosition`](AnimationProperties/#offsetPosition): (See: [AnimateTrack](#AnimateTrack))
 ```js
 {
   "b": 3.0,
@@ -167,15 +167,15 @@ However, multiple `AnimateTrack` events may animate separate properties at the s
 Although not recommended, properties can be set to `null` to "erase" a track's property (This obviously cannot have a duration). This will return that property to as if it was never set at all. This is highly not recommended because it cannot update active objects and can instead be done by setting the property to a default point definition. i.e. `[[0,0,0,0]]`
 
 ### Track Properties
-- [`offsetPosition`](AnimationProperties.md/#offsetPosition)
-- [`offsetWorldRotation`](AnimationProperties.md/#offsetWorldRotation)
-- [`localRotation`](AnimationProperties.md/#localRotation)
-- [`scale`](AnimationProperties.md/#scale)
-- [`dissolve`](AnimationProperties.md/#dissolve)
-- [`dissolveArrow`](AnimationProperties.md/#dissolveArrow)
-- [`color`](AnimationProperties.md/#color) (Chroma)
-- [`interactable`](AnimationProperties.md/#interactable)
-- [`time`](AnimationProperties.md/#time)
+- [`offsetPosition`](AnimationProperties/#offsetPosition)
+- [`offsetWorldRotation`](AnimationProperties/#offsetWorldRotation)
+- [`localRotation`](AnimationProperties/#localRotation)
+- [`scale`](AnimationProperties/#scale)
+- [`dissolve`](AnimationProperties/#dissolve)
+- [`dissolveArrow`](AnimationProperties/#dissolveArrow)
+- [`color`](AnimationProperties/#color) (Chroma)
+- [`interactable`](AnimationProperties/#interactable)
+- [`time`](AnimationProperties/#time)
 
 ```js
 // Example
@@ -221,15 +221,15 @@ Although not recommended, path properties can be set to `null` to "erase" a trac
 
 ### Path Properties
 
-- [`offsetPosition`](AnimationProperties.md/#offsetPosition)
-- [`offsetWorldRotation`](AnimationProperties.md/#offsetWorldRotation)
-- [`localRotation`](AnimationProperties.md/#localRotation)
-- [`scale`](AnimationProperties.md/#scale)
-- [`dissolve`](AnimationProperties.md/#dissolve)
-- [`dissolveArrow`](AnimationProperties.md/#dissolveArrow)
-- [`color`](AnimationProperties.md/#color) (Chroma)
-- [`interactable`](AnimationProperties.md/#interactable)
-- [`definitePosition`](AnimationProperties.md/#definitePosition)
+- [`offsetPosition`](AnimationProperties/#offsetPosition)
+- [`offsetWorldRotation`](AnimationProperties/#offsetWorldRotation)
+- [`localRotation`](AnimationProperties/#localRotation)
+- [`scale`](AnimationProperties/#scale)
+- [`dissolve`](AnimationProperties/#dissolve)
+- [`dissolveArrow`](AnimationProperties/#dissolveArrow)
+- [`color`](AnimationProperties/#color) (Chroma)
+- [`interactable`](AnimationProperties/#interactable)
+- [`definitePosition`](AnimationProperties/#definitePosition)
 
 ```js
 // Example
@@ -259,7 +259,7 @@ Although not recommended, path properties can be set to `null` to "erase" a trac
   }
 }
 ```
-`AssignTrackParent` will create an new GameObject with a [TransformController](Environment.md/#transformcontroller) and parent any number of children tracks to it.
+`AssignTrackParent` will create an new GameObject with a [TransformController](Environment/#transformcontroller) and parent any number of children tracks to it.
 
 ## AssignPlayerToTrack
 ```js
@@ -271,7 +271,7 @@ Although not recommended, path properties can be set to `null` to "erase" a trac
   }
 }
 ```
-`AssignPlayerToTrack` will assign the player a [TransformController](Environment.md/#transformcontroller).
+`AssignPlayerToTrack` will assign the player a [TransformController](Environment/#transformcontroller).
 
 ### IT IS HIGHLY RECOMMENDED TO HAVE A TRACK DEDICATED TO THE PLAYER, AND NOT USE EASINGS IN MOVEMENT.
 This is VR, non-linear movement or any form of rotation can easily cause severe motion sickness.
@@ -292,7 +292,7 @@ To clarify, it is very easy to make people motion sick with player tracks, pleas
   }
 }
 ```
-`AnimateComponent` allows for animating [components](Environment.md/#Components). Animating fog [demo](https://streamable.com/d1ztwq).
+`AnimateComponent` allows for animating [components](Environment/#Components). Animating fog [demo](https://streamable.com/d1ztwq).
 
 ```js
 // Example

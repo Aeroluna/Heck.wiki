@@ -50,7 +50,7 @@ Available components:
   * `"colorAlphaMultiplier"`
   * `"bloomFogIntensityMultiplier"`
 
-Additionally, components can be animated using the [`AnimateComponent`](Animation.md/#AnimateTrack) custom event.
+Additionally, components can be animated using the [`AnimateComponent`](Animation/#AnimateTrack) custom event.
 
 ## Geometry
 Tired of only being able to move existing objects? Geometry allows you to create your own primitive shapes. Instead of defining `"id"` and `"lookupMethod"`, use `"geometry"`.

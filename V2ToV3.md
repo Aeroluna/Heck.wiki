@@ -4,7 +4,7 @@
 - `"_position" -> "coordinates"` : Changed to not be confused with Unity transform property.
 - `"_rotation" -> "worldRotation"`: Changed to not be confused with Unity transform property.
 - `"_interactable" -> "uninteractable"`: Inverted.
-- `"_fake" -> REMOVED`: Fake objects now belong in [separate array](Objects.md/#noodle-extensions).
+- `"_fake" -> REMOVED`: Fake objects now belong in [separate array](Objects/#noodle-extensions).
 
 ## Underscore removed
 - `"_localRotation" -> "localRotation"`
@@ -79,7 +79,7 @@ All fields for custom events have their underscores removed.
 All fields for environment enhancement have their underscores removed.
 
 ## Changes
-- `"_lightID" -> REMOVED`: Use [component system](Environment.md/#components) instead.
+- `"_lightID" -> REMOVED`: Use [component system](Environment/#components) instead.
 - `"AssignFogTrack" -> REMOVED`: Use component system instead.
 
 # Properties

@@ -1,6 +1,6 @@
 So you want to know how to heck?
 
-Remember, if you want to use any of these features, you MUST add the appropiate mod as a requirement for your map. You can go [here](https://github.com/Kylemc1413/SongCore/blob/master/README.md) to see how adding requirements to the info.dat works.
+Remember, if you want to use any of these features, you MUST add the appropiate mod as a requirement for your map. You can go [here](https://github.com/Kylemc1413/SongCore/blob/master/README) to see how adding requirements to the info.dat works.
 
 Currently these requirements are:
 ```json

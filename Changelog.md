@@ -3,7 +3,7 @@
 * Fixed bug where flip and before jump note line layer were not being calculated for v3 maps.
 * Fixed bug where precision placed notes would unintentionally have a flipLineIndex set, causing them to slide. (https://github.com/Aeroluna/Heck/issues/49)
 * Fixed hard crash when playing a noodle extensions map in multiplayer. (thank you @Goobwabber)
-* Changed `AssignTrackParent` and `AssignPlayerToTrack` to use the standard [TransformController](Environment.md/#TransformController) controls (`position`, `localPosition`, `rotation`, `localRotation`, `scale`). This change only affects v3 maps.
+* Changed `AssignTrackParent` and `AssignPlayerToTrack` to use the standard [TransformController](Environment/#TransformController) controls (`position`, `localPosition`, `rotation`, `localRotation`, `scale`). This change only affects v3 maps.
 * Changed `pointDefinitions` from an array to an object.
 * Added various under-the-hood performance improvements.
 * Added arc/chain noodling support.
@@ -11,20 +11,20 @@
 * Changed `AssignPlayerToTrack` to no longer reset position while paused but instead move pause menu to player. (Works in multiplayer as well)
 
 ## Chroma v2.6.0 (?)
-* Added new [geometry system](Environment.md/#geometry) for instantiating primitive shapes in environment.
-* Added [component system](Environment.md/#components) for v3.
+* Added new [geometry system](Environment/#geometry) for instantiating primitive shapes in environment.
+* Added [component system](Environment/#components) for v3.
 * Removed old method for assigning light ids, use new component system. This change only affects v3 maps.
 * Added `ILightWithId` component. Fields: `lightID`, `type`.
 * Removed `AssignFogTrack` event. This change only affects v3 maps.
 * Added `BloomFogEnvironment` component. Fields: `attenuation`, `offset`, `startY`, `height`. Animateable.
 * Added `TubeBloomPrePassLight` component. Fields: `colorAlphaMultiplier`, `bloomFogIntensityMultiplier`. Animateable.
-* Added [`AnimateComponent`](Animation.md/#animatecomponent) event for animating previous components.
+* Added [`AnimateComponent`](Animation/#animatecomponent) event for animating previous components.
 * Added arc/chain coloring
 
 ## Heck v1.4.0 (?)
-* Added [ReLoader](ReLoader.md). To activate, you must be in debug mode (Activated with the `-aerolunaisthebestmodder` launch param).
+* Added [ReLoader](ReLoader). To activate, you must be in debug mode (Activated with the `-aerolunaisthebestmodder` launch param).
 * Added Settings Setter to multiplayer. (thanks @Goobwabber)
-* Added [TransformController](Environment.md/#TransformController) to be used by other mods.
+* Added [TransformController](Environment/#TransformController) to be used by other mods.
 
 ## Chroma v2.5.16 (5/30/22)
 * Fixed critical bug where many lights would have incorrect type and light id. (https://github.com/Aeroluna/Heck/issues/33)
