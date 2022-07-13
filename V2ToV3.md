@@ -111,3 +111,8 @@ The format for point definitions no longer uses an array.
     }
 }
 ```
+
+# HeckedV2toV3 Converter
+https://github.com/Aeroluna/HeckedV2ToV3
+
+Known issues: Does not handle light gradients or "AssignTrackParent"/"AssignPlayerToTrack" properly.
