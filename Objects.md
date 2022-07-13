@@ -33,7 +33,7 @@ When sorting your notes, sort by `coordinates`, not `x` (lineIndex) and `y` (lin
 }
 ```
 
-## Notes & Obstacles
+## All Objects
 * `"coordinates"`: `[x, y]` (float) Should be self explanatory. Will override `x` and `y` NOTE: All positions are based off [Beatwalls system](https://camo.githubusercontent.com/295a4c05e569c99c6bf07cfabda8d80afdec1b7d/68747470733a2f2f692e696d6775722e636f6d2f557a37614944672e706e673d31303078313030).
 * `"worldRotation"`: `[x, y, z]` (float) Also known as "world rotation". Think the `360Degree` Characteristic but way more options. This field can also be just a single float (`"worldRotation": 90`) and it will be interpreted as [0, x, 0] (`"worldRotation": [0, 90, 0]`). [0, 0, 0] will always be the initial position the player is facing at the beginning of the song.
 * `"localRotation"`: `[x, y, z]` (float) Allows you to [rotate the object](https://cdn.discordapp.com/attachments/642393483000283146/695698691943825559/unknown.png). This won't affect the direction it spawns from or the path it takes. The origin for walls is the front bottom center, [as illustrated by spooky](https://cdn.discordapp.com/attachments/642393483000283146/725065831850967150/unknown.png). THIS MAY HAVE SOME STRANGE EFFECTS ON NOTES.
