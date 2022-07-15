@@ -73,10 +73,10 @@
 All fields for custom events have their underscores removed.
 
 ## Changes
-- `"AssignTrackParent"/"AssignPlayerToTrack"`: Now uses TransformController and standard transform properties.
+- `"AssignTrackParent"/"AssignPlayerToTrack"`: Now uses TransformController and standard transform properties. No longer internally multiplies position values by 0.6.
 
 # Environment Enhancement
-All fields for environment enhancement have their underscores removed.
+All fields for environment enhancement have their underscores removed. No longer internally multiplies position values by 0.6.
 
 ## Changes
 - `"_lightID" -> REMOVED`: Use [component system](Environment/#components) instead.
