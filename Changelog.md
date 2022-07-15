@@ -1,4 +1,4 @@
-## Noodle Extensions v1.5.0 (?)
+## Noodle Extensions v1.5.0 (7/15/22)
 * Fixed bug where `"_flip"` would not be read for v2 maps. (https://github.com/Aeroluna/Heck/issues/51)
 * Fixed bug where flip and before jump note line layer were not being calculated for v3 maps.
 * Fixed bug where precision placed notes would unintentionally have a flipLineIndex set, causing them to slide. (https://github.com/Aeroluna/Heck/issues/49)
@@ -10,7 +10,7 @@
 * Uncapped arc height. Don't ask to uncap x position because it is impossible.
 * Changed `AssignPlayerToTrack` to no longer reset position while paused but instead move pause menu to player. (Works in multiplayer as well)
 
-## Chroma v2.6.0 (?)
+## Chroma v2.6.0 (7/15/22)
 * Added new [geometry system](Environment/#geometry) for instantiating primitive shapes in environment.
 * Added [component system](Environment/#components) for v3.
 * Removed old method for assigning light ids, use new component system. This change only affects v3 maps.
@@ -21,7 +21,7 @@
 * Added [`AnimateComponent`](Animation/#animatecomponent) event for animating previous components.
 * Added arc/chain coloring
 
-## Heck v1.4.0 (?)
+## Heck v1.4.0 (7/15/22)
 * Added [ReLoader](ReLoader). To activate, you must be in debug mode (Activated with the `-aerolunaisthebestmodder` launch param).
 * Added Settings Setter to multiplayer. (thanks @Goobwabber)
 * Added [TransformController](Environment/#TransformController) to be used by other mods.
