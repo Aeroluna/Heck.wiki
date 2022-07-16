@@ -25,6 +25,7 @@
 * Added [ReLoader](ReLoader). To activate, you must be in debug mode (Activated with the `-aerolunaisthebestmodder` launch param).
 * Added Settings Setter to multiplayer. (thanks @Goobwabber)
 * Added [TransformController](Environment/#TransformController) to be used by other mods.
+* Added `repeat` field for AnimateTrack.
 
 ## Chroma v2.5.16 (5/30/22)
 * Fixed critical bug where many lights would have incorrect type and light id. (https://github.com/Aeroluna/Heck/issues/33)
