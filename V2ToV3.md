@@ -16,7 +16,7 @@
 
 ## Changes
 - `"_cutDirection" -> REMOVED`: Use the angle offset `"a"` field instead.
-- `"_disableSpawnEffect" -> "showSpawnEffect"` Inverted and now allows forcing spawn effect regardless of player setting.
+- `"_disableSpawnEffect" -> "spawnEffect"` Inverted and now allows forcing spawn effect regardless of player setting.
 
 ## Underscore removed
 - `"_flip" -> "flip"`
