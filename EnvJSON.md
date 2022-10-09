@@ -1,0 +1,28 @@
+After creating a custom environment, they can be turned into a shareable standalone JSON that can be used on any map like the override environment option. These JSONs must be placed in `Beat Saber/UserData/Chroma/Environments/` and must have the file extension `.dat`. These files will be loaded when you launch Beat Saber and will produce errors in your log when any fail to load.
+
+## Structure
+```js
+{
+	"version": "1.0.0", // must be 1.0.0 to work
+	"name": "my environment!",
+	"author": "Aeroluna",
+	"environmentVersion": "0.0.1", // the version of your custom environment
+	"environmentName": "DragonsEnvironment", // the name of the base environment to load
+	"description": "check out my cool environment", // unused for now
+	"features": { // activates certain features for your environment, see below
+		"forceEffectsFilter": "NoEffects"
+  },
+	"environment": [ // your environment!
+    {
+      "id": "^.*\\[\\d*[13579]\\]BigTrackLaneRing\\(Clone\\)$",
+      "lookupMethod": "Regex",
+      "scale": [0.1, 0.1, 0.1]
+    }
+  ]
+}
+```
+
+## Features
+* `"useChromaEvents"`: `true` Forces Chroma to load its features such as rgb lights and light ids.
+* `"forceEffectsFilter"`: `"AllEffects"` `"StrobeFilter"` `"NoEffects"` Forces the effects filter option to a specific preset.
+* `"basicBeatmapEvents"`: `[]` Loads basic lighting events into the map.

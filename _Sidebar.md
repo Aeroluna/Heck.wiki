@@ -2,6 +2,7 @@
   * [Objects (Notes/Obstacles)](Objects)
   * [Events](Events)
   * [Environment](Environment)
+    * [User Shared Environments](EnvJSON)
   * [Settings](Settings)
   * [Animation](Animation)
     * [Properties](AnimationProperties)
