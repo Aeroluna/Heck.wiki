@@ -50,6 +50,19 @@ Available components:
   * `"colorAlphaMultiplier"`
   * `"bloomFogIntensityMultiplier"`
 
+Example:
+```json
+{
+  "id": "DragonsEnvironment.[0]Environment",
+  "lookupMethod": "Exact",
+  "components": {
+    "BloomFogEnvironment": {
+      "attenuation": 0.2
+    }
+  }
+},
+```
+
 Additionally, components can be animated using the [`AnimateComponent`](Animation/#AnimateTrack) custom event.
 
 ## Geometry
