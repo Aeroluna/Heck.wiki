@@ -154,7 +154,8 @@ This will instantly apply a path animation to the object. See [`AssignPathAnimat
     "track": string, // The track you want to animate.
     "duration": float, // The length of the event in beats (defaults to 0).
     "easing": string, // An easing for the animation to follow (defaults to easeLinear).
-    "property": point definition // The property you want to animate.
+    "property": point definition, // The property you want to animate.
+    "repeat": int // How many times to repeat this event (defaults to 0)
   }
 }
 ```
