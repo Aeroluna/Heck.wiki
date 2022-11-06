@@ -68,14 +68,14 @@ Point definitions can also be defined inside the `pointDefinitions` field of you
 {
   "version": "3.0.0",
   "customData": {
-    "pointDefinitions": [
+    "pointDefinitions": {
       "ZigZagPosition": [
         [0, 0, 0, 0],
         [1, 0, 0, 0.25],
         [-1, 0, 0, 0.75],
         [0, 0, 0, 1]
       ]
-    ],
+    },
     "customEvents": [
       {
         "b": 3.0,

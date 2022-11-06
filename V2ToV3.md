@@ -70,6 +70,9 @@
 
 
 # Custom Events
+- `"_time" -> "b"`
+- `"_type" -> "t"`
+- `"_data" -> "d"`
 All fields for custom events have their underscores removed.
 
 ## Changes

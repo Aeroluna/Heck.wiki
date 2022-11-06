@@ -49,11 +49,15 @@ When sorting your notes, sort by `coordinates`, not `x` (lineIndex) and `y` (lin
 ## Obstacles
 * `"size"`: `[w, h, l]` (float) Width, height and length of the wall. `"size": [1, 1, 1]` will be perfectly square. Each number is fully optional and will default to `w` (width), and `h` (height), and while `d` (duration) will still control the lifetime, the length of the wall will be controled by `size` respectively.
 
+## Sliders
+* `"disableNoteGravity"`: (bool) See above.
+* `"tailCoordinates"` `[x, y]` (float) `coordinates` but for the tail.
+
 # Chroma
 
 NOTE: All RGBA values are on a 0-1 scale (Not a 0-255 scale).
 
-## Notes & Obstacles
+## All Objects
 * `"color"`: `[r, g, b, a]` (float) Array of RGB values (Alpha is optional and will default to 1 if not specified).
 
 ## Notes
