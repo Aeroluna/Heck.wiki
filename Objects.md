@@ -45,6 +45,10 @@ When sorting your notes, sort by `coordinates`, not `x` (lineIndex) and `y` (lin
 * `"flip"`: `[flip line index, flip jump]` (float) Flip notes from an initial spawn position to its true position. [PREVIEW](https://streamable.com/9o2puz) (Map by AaltopahWi). Flip line index is the initial `x` the note will spawn at and flip jump is how high (or low) the note will jump up (or down) when flipping to its true position. Base game behaviour will set one note's flip jump to -1 and the other to 1.
 * `"disableNoteGravity"`: (bool) When true, notes will no longer do [their animation where they float up](https://streamable.com/28rqhy).
 * `"disableNoteLook"`: (bool) When true, notes will no longer rotate towards the player.
+* `"disableBadCutDirection"`: (bool) When true, the note cannot be cut from wrong direction.
+* `"disableBadCutSpeed"`: (bool) When true, the note cannot be cut with insufficient speed.
+* `"disableBadCutSaberType"`: (bool) When true, the note cannot be cut with the wrong saber.
+* `"link"`: (string) When cut, all notes with the same link string will also be cut.
 
 ## Obstacles
 * `"size"`: `[w, h, l]` (float) Width, height and length of the wall. `"size": [1, 1, 1]` will be perfectly square. Each number is fully optional and will default to `w` (width), and `h` (height), and while `d` (duration) will still control the lifetime, the length of the wall will be controled by `size` respectively.
