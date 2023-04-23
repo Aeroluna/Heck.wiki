@@ -62,7 +62,7 @@ These settings are implemented by Heck by default.
     * `"_noteJumpFixedDuration"`: (float)
     * `"_noteJumpStartBeatOffset"`: (float)
     * `"_hideNoteSpawnEffect"`: (bool)
-    * `"_adaptiveSfx"`: (float)
+    * `"_adaptiveSfx"`: (bool)
     * `"_environmentEffectsFilterDefaultPreset"`: (AllEffects, Strobefilter, NoEffects)
     * `"_environmentEffectsFilterExpertPlusPreset"`: (AllEffects, Strobefilter, NoEffects)
 * `"_modifiers"`
