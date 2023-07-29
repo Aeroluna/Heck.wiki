@@ -8,7 +8,7 @@ After creating a custom environment, they can be turned into a shareable standal
 	"author": "Aeroluna",
 	"environmentVersion": "0.0.1", // the version of your custom environment
 	"environmentName": "DragonsEnvironment", // the name of the base environment to load
-	"description": "check out my cool environment", // unused for now
+	"description": "check out my cool environment", // unused for now, but still required
 	"features": { // activates certain features for your environment, see below
 		"forceEffectsFilter": "NoEffects"
   },
@@ -18,7 +18,13 @@ After creating a custom environment, they can be turned into a shareable standal
       "lookupMethod": "Regex",
       "scale": [0.1, 0.1, 0.1]
     }
-  ]
+  ],
+  "materials": { // optional field if you want materials!
+    "green standard": {
+      "color": [0, 1, 0, 0],
+      "shader": "Standard"
+    }
+  }
 }
 ```
 
