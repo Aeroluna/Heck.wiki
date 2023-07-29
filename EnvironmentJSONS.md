@@ -3,16 +3,16 @@ After creating a custom environment, they can be turned into a shareable standal
 ## Structure
 ```js
 {
-	"version": "1.0.0", // must be 1.0.0 to work
-	"name": "my environment!",
-	"author": "Aeroluna",
-	"environmentVersion": "0.0.1", // the version of your custom environment
-	"environmentName": "DragonsEnvironment", // the name of the base environment to load
-	"description": "check out my cool environment", // unused for now, but still required
-	"features": { // activates certain features for your environment, see below
-		"forceEffectsFilter": "NoEffects"
+  "version": "1.0.0", // must be 1.0.0 to work
+  "name": "my environment!",
+  "author": "Aeroluna",
+  "environmentVersion": "0.0.1", // the version of your custom environment
+  "environmentName": "DragonsEnvironment", // the name of the base environment to load
+  "description": "check out my cool environment", // unused for now, but still required
+  "features": { // activates certain features for your environment, see below
+    "forceEffectsFilter": "NoEffects"
   },
-	"environment": [ // your environment!
+  "environment": [ // your environment!
     {
       "id": "^.*\\[\\d*[13579]\\]BigTrackLaneRing\\(Clone\\)$",
       "lookupMethod": "Regex",
