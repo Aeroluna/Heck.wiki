@@ -269,7 +269,7 @@ Although not recommended, path properties can be set to `null` to "erase" a trac
   "t": "AssignPlayerToTrack",
   "d": {
     "track": string // The track you wish to assign the player to.
-    "target: string // (optional) The specific player object you wish to target.
+    "target": string // (optional) The specific player object you wish to target.
   }
 }
 ```
