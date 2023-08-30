@@ -109,7 +109,7 @@ The format for point definitions no longer uses an array.
 
 // V3:
 {
-    "_pointDefinitions": {
+    "pointDefinitions": {
         "something": [0, 1, 0]
     }
 }
