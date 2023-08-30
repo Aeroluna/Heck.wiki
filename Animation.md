@@ -269,10 +269,12 @@ Although not recommended, path properties can be set to `null` to "erase" a trac
   "t": "AssignPlayerToTrack",
   "d": {
     "track": string // The track you wish to assign the player to.
+    "target": string // (optional) The specific player object you wish to target.
   }
 }
 ```
 `AssignPlayerToTrack` will assign the player a [TransformController](Environment/#transformcontroller).
+Available targets are `Root`, `Head`, `LeftHand`, and `RightHand`.
 
 ### IT IS HIGHLY RECOMMENDED TO HAVE A TRACK DEDICATED TO THE PLAYER, AND NOT USE EASINGS IN MOVEMENT.
 This is VR, non-linear movement or any form of rotation can easily cause severe motion sickness.
