@@ -6,6 +6,7 @@
   * [Settings](Settings)
   * [Animation](Animation)
     * [Properties](AnimationProperties)
+    * [Modifiers](Modifiers)
   * [ReLoader](ReLoader)
   * [Changelog](Changelog)
   * [Upgrading from V2 to V3](V2ToV3)
