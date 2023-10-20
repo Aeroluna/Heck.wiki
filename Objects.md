@@ -21,15 +21,15 @@ Example:
 When sorting your notes, sort by `coordinates`, not `x` (lineIndex) and `y` (lineLayer). If you wish to create fake notes, that is notes that do not show up in the note/wall count and not count towards score in any way, you must place them in a separate array within customData. These arrays are called `fakeColorNotes`, `fakeBombNotes`, `fakeObstacles` and `fakeBurstSliders`.
 ```json
 "customData":{
-	"fakeColorNotes": [
-		{
-			"b": 15,
-			"x": 0,
-			"y": 1,
-			"c": 0,
-			"d": 0
-		}
-	]
+  "fakeColorNotes": [
+    {
+      "b": 15,
+      "x": 0,
+      "y": 1,
+      "c": 0,
+      "d": 0
+    }
+  ]
 }
 ```
 
