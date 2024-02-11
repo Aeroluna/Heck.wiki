@@ -93,7 +93,7 @@ Example:
 
 ### Material
 *  `"color"`: (float)
-*  `"shader"`: (string) What shader to use. OpqaueLight and TransparentLight will create a TubeBloomPrePassLightWithId and TubeBloomPrePassLight and can be controlled by standard lighting events. TransparentLight will be invisible when the light is turned off. (Standard, OpaqueLight, TransparentLight)
+*  `"shader"`: (string) What shader to use. OpaqueLight and TransparentLight will create a TubeBloomPrePassLightWithId and TubeBloomPrePassLight and can be controlled by standard lighting events. TransparentLight will be invisible when the light is turned off. (Standard, OpaqueLight, TransparentLight)
 *  `"track"`: (string) Assign the material to a track, allowing you to animate the `color`.
 *  `"shaderKeywords"`: (string) Array. By default, each shader has its default keywords. This allows overwriting the keywords of the shader. ![keyworddiff](media/shaderKeyword.png)
 
