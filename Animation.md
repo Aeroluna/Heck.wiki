@@ -216,6 +216,8 @@ In this case, the time value of the point definition is the point each object on
 
 Meaning a point with time `0` would be right when the object finishes jumping in, a point with time `0.5` would be when the object reaches the player, at `0.75`, walls and notes will begin their despawn animation and start flying away very quickly, and `1` being right when the object despawns.
 
+![thanksbullet](media/pathanimationpoints.png)
+
 **Note:** Objects CANNOT be animated while they are in their jumping animation. During that time, they will instead strictly use the first point in the point definition.
 
 Although not recommended, path properties can be set to `null` to "erase" a track's path property. This will return that path property to as if it was never set at all. It is highly not recommended because although usually you can interpolate from one path animation to another using `duration`, you cannot interpolate from `null`.
