@@ -22,7 +22,7 @@ ex:
   "t": "AnimateTrack",
   "d": {
     "track": "tutorialnote1",
-    "color": ["baseNote1Color"] // just use the left hand note color
+    "color": ["baseNote1Color"] // just use the right hand note color
   }
 },
 ```
