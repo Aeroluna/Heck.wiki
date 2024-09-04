@@ -14,7 +14,7 @@ ex:
   "t": "AnimateTrack",
   "d": {
     "track": "tutorialnote0",
-    "color": ["baseNote0Color", [ 0.4, 0.4, 0.4, 1, "opMul"]] // take the color of right hand notes, and multiply the the rgb values by 0.4
+    "color": ["baseNote0Color", [ 0.4, 0.4, 0.4, 1, "opMul"]] // take the color of left hand notes, and multiply the the rgb values by 0.4
   }
 },
 {
