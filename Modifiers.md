@@ -31,6 +31,18 @@ Noodle Extensions
 - `baseHeadLocalPosition`
 - `baseLeftHandLocalPosition`
 - `baseRightHandLocalPosition`
+- `baseHeadLocalRotation`
+- `baseLeftHandLocalRotation`
+- `baseRightHandLocalRotation`
+- `baseHeadPosition`
+- `baseLeftHandPosition`
+- `baseRightHandPosition`
+- `baseHeadRotation`
+- `baseLeftHandRotation`
+- `baseRightHandRotation`
+- `baseHeadLocalScale`
+- `baseLeftHandLocalScale`
+- `baseRightHandLocalScale`
 
 Chroma
 - `baseNote0Color`
