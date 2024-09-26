@@ -63,8 +63,8 @@ These settings are implemented by Heck by default.
     * `"_noteJumpStartBeatOffset"`: (float)
     * `"_hideNoteSpawnEffect"`: (bool)
     * `"_adaptiveSfx"`: (bool)
-    * `"_environmentEffectsFilterDefaultPreset"`: (AllEffects, Strobefilter, NoEffects)
-    * `"_environmentEffectsFilterExpertPlusPreset"`: (AllEffects, Strobefilter, NoEffects)
+    * `"_environmentEffectsFilterDefaultPreset"`: (AllEffects, StrobeFilter, NoEffects)
+    * `"_environmentEffectsFilterExpertPlusPreset"`: (AllEffects, StrobeFilter, NoEffects)
 * `"_modifiers"`
     * `"_energyType"`: (Bar, Battery)
     * `"_noFailOn0Energy"`: (bool)
