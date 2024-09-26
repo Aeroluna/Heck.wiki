@@ -47,6 +47,7 @@ Noodle Extensions
 Chroma
 - `baseNote0Color`
 - `baseNote1Color`
+- `baseObstaclesColor`
 - `baseSaberAColor`
 - `baseSaberBColor`
 - `baseEnvironmentColor0`
@@ -55,4 +56,3 @@ Chroma
 - `baseEnvironmentColor0Boost`
 - `baseEnvironmentColor1Boost`
 - `baseEnvironmentColorWBoost`
-- `baseObstaclesColor`
