@@ -28,20 +28,20 @@ ex:
 ```
 
 Noodle Extensions
-- `baseHeadLocalPosition`
-- `baseLeftHandLocalPosition`
-- `baseRightHandLocalPosition`
-- `baseHeadLocalRotation`
-- `baseLeftHandLocalRotation`
-- `baseRightHandLocalRotation`
 - `baseHeadPosition`
-- `baseLeftHandPosition`
-- `baseRightHandPosition`
+- `baseHeadLocalPosition`
 - `baseHeadRotation`
-- `baseLeftHandRotation`
-- `baseRightHandRotation`
+- `baseHeadLocalRotation`
 - `baseHeadLocalScale`
+- `baseLeftHandPosition`
+- `baseLeftHandLocalPosition`
+- `baseLeftHandRotation`
+- `baseLeftHandLocalRotation`
 - `baseLeftHandLocalScale`
+- `baseRightHandPosition`
+- `baseRightHandLocalPosition`
+- `baseRightHandRotation`
+- `baseRightHandLocalRotation`
 - `baseRightHandLocalScale`
 
 Chroma
