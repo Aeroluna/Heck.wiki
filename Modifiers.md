@@ -27,7 +27,7 @@ ex:
 },
 ```
 
-Noodle Extensions
+Player Transform
 - `baseHeadPosition`
 - `baseHeadLocalPosition`
 - `baseHeadRotation`
@@ -44,7 +44,7 @@ Noodle Extensions
 - `baseRightHandLocalRotation`
 - `baseRightHandLocalScale`
 
-Chroma
+Color
 - `baseNote0Color`
 - `baseNote1Color`
 - `baseObstaclesColor`
@@ -56,3 +56,15 @@ Chroma
 - `baseEnvironmentColor0Boost`
 - `baseEnvironmentColor1Boost`
 - `baseEnvironmentColorWBoost`
+
+Scoring
+- `baseCombo`
+- `baseMultipliedScore`
+- `baseImmediateMaxPossibleMultipliedScore`
+- `baseModifiedScore`
+- `baseImmediateMaxPossibleModifiedScore`
+- `baseRelativeScore`
+- `baseMultiplier`
+- `baseEnergy`
+- `baseSongTime`
+- `baseSongLength`
