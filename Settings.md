@@ -99,3 +99,37 @@ These settings are implemented by Heck by default.
     * `"_disableEnvironmentEnhancements"`: (bool)
     * `"_disableNoteColoring"`: (bool)
     * `"_forceZenModeWalls"`: (bool)
+
+# Other Mods
+There are a handful of other mods with support for Settings Setter as well.
+
+Main properties for these will be provided here, and the full list of available settings will be linked alongside if required.
+
+## Counters+
+Basic settings (see full list below):
+* `"_countersPlus"`
+    * `"_mainEnabled"`: (bool)
+    * `"_mainParentedToBaseGameHUD"` : (bool)
+    * `"_missedEnabled"`: (bool)
+    * `"_progressEnabled"`: (bool)
+    * `"_scoreEnabled"`: (bool)
+    * `"_personalBestEnabled"`: (bool)
+    * `"_speedEnabled"`: (bool)
+    * `"_cutEnabled"`: (bool)
+    * `"_spinometerEnabled"`: (bool)
+    * `"_notesLeftEnabled"`: (bool)
+    * `"_failEnabled"`: (bool)
+
+[Counters+ Wiki for full property list](https://github.com/NuggoDEV/CountersPlus/wiki/For-Developers#heck-integration)
+- This includes things like HUD offsets, size, colours, etc.
+
+## UITweaks
+All available settings:
+* `"_uiTweaks"`
+    * `"_multiplierEnabled"`: (bool)
+    * `"_energyEnabled"`: (bool)
+    * `"_comboEnabled"`: (bool)
+    * `"_positionEnabled"`: (bool)
+    * `"_progressEnabled"`: (bool)
+
+[UITweaks Wiki](https://github.com/Exomanz/UITweaks/wiki/IV.-Heck-Integration-(Mapping))
