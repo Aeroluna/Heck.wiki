@@ -66,3 +66,4 @@ NOTE: All RGBA values are on a 0-1 scale (Not a 0-255 scale).
 
 ## Notes
 * `"spawnEffect"`: (bool) Set to false and the note spawn effect will be hidden. True and the note spawn effect will spawn regardless of player setting.
+* `"disableNoteDebris"`: (bool) When true, cutting the note spawns no debris.
