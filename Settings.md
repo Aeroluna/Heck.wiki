@@ -60,7 +60,7 @@ These settings are implemented by Heck by default.
     * `"_saberTrailIntensity"`: (float)
     * `"_noteJumpDurationTypeSettings`: (Dynamic, Static)
     * `"_noteJumpFixedDuration"`: (float)   -> *Only available w/ "Static"*
-    * `"_noteJumpStartBeatOffset"`: (float) -> *Only available w/ "Dynamic"* -> Close: `-0.5`, Closer: `-0.25`, Default: `0`, Further: `0.25`, Far: `0.5`
+    * `"_noteJumpStartBeatOffset"`: (float) -> *Only available w/ "Dynamic"* -> Close:`-0.5`, Closer:`-0.25`, Default:`0`, Further:`0.25`, Far:`0.5`
     * `"_hideNoteSpawnEffect"`: (bool)
     * `"_adaptiveSfx"`: (bool)
     * `"_environmentEffectsFilterDefaultPreset"`: (AllEffects, StrobeFilter, NoEffects)
