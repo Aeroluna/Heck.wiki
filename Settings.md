@@ -54,13 +54,13 @@ These settings are implemented by Heck by default.
     * `"_sfxVolume"`: (float)
     * `"_reduceDebris"`: (bool)
     * `"_noTextsAndHuds"`: (bool)
-    * `"_noFailEffects"`: (bool) Hidden setting, this will hide "Miss" text.
+    * `"_noFailEffects"`: (bool) -> Hidden setting: *This will hide "Miss" text.*
     * `"_advancedHud"`: (bool)
     * `"_autoRestart"`: (bool)
     * `"_saberTrailIntensity"`: (float)
     * `"_noteJumpDurationTypeSettings`: (Dynamic, Static)
-    * `"_noteJumpFixedDuration"`: (float)
-    * `"_noteJumpStartBeatOffset"`: (float)
+    * `"_noteJumpFixedDuration"`: (float)   -> *Only available w/ "Static"*
+    * `"_noteJumpStartBeatOffset"`: (float) -> *Only available w/ "Dynamic"* -> Close: `-0.5`, Closer: `-0.25`, Default: `0`, Further: `0.25`, Far: `0.5`
     * `"_hideNoteSpawnEffect"`: (bool)
     * `"_adaptiveSfx"`: (bool)
     * `"_environmentEffectsFilterDefaultPreset"`: (AllEffects, StrobeFilter, NoEffects)
@@ -69,9 +69,9 @@ These settings are implemented by Heck by default.
     * `"_energyType"`: (Bar, Battery)
     * `"_noFailOn0Energy"`: (bool)
     * `"_instaFail"`: (bool)
-    * `"_failOnSaberClash"`: (bool) Hidden setting, instantly fails player when sabers clash.
-    * `"_enabledObstacleType"`: (All, FullHeightOnly, NoObstacles) FullHeightOnly is a hidden setting and disables crouch walls.
-    * `"_fastNotes"`: (bool) Hidden setting, forces NJS to 20.
+    * `"_failOnSaberClash"`: (bool) -> Hidden setting: *Instantly fails player when sabers clash.*
+    * `"_enabledObstacleType"`: (All, FullHeightOnly, NoObstacles) -> `"FullHeightOnly"` *is a hidden setting and disables crouch walls.*
+    * `"_fastNotes"`: (bool) -> Hidden setting: *Forces NJS to 20.*
     * `"_strictAngles"`: (bool)
     * `"_disappearingArrows"`: (bool)
     * `"_ghostNotes"`: (bool)
@@ -82,14 +82,14 @@ These settings are implemented by Heck by default.
     * `"_zenMode"`: (bool)
     * `"_smallCubes"`: (bool)
 * `"_environments"`
-    * `"_overrideEnvironments"`: (bool) Enable or disable user environment.
+    * `"_overrideEnvironments"`: (bool) *Enable or disable user environment.*
 * `"_colors"`
-    * `"_overrideDefaultColors"`: (bool) Enable or disable user color scheme.
+    * `"_overrideDefaultColors"`: (bool) *Enable or disable user color scheme.*
 * `"_graphics"`
-    * `"_mirrorGraphicsSettings"`: (int) 0 - 3
-    * `"_mainEffectGraphicsSettings"`: (int) 0 - 1 "Bloom Post Process"
-    * `"_smokeGraphicsSettings"`: (int) 0 - 1
-    * `"_burnMarkTrailsEnabled"`: (bool) Hidden setting, hides burn trails left by sabers.
+    * `"_mirrorGraphicsSettings"`: (int) 0 - 3 -> *Off/Low (0/1) will not create cameras. "Low" duplicates base game notes to create a "fake" mirror.*
+    * `"_mainEffectGraphicsSettings"`: (int) 0 - 1 "Bloom Post Process" -> *Disabling will switch to baked/fake "Quest style" bloom*
+    * `"_smokeGraphicsSettings"`: (int) 0 - 1 -> *Also enables depth texture/"Soft Particles" when used.*
+    * `"_burnMarkTrailsEnabled"`: (bool) -> Hidden setting: *Hides burn trails left by sabers.*
     * `"_screenDisplacementEffectsEnabled"`: (bool)
     * `"_maxShockwaveParticles"`: (int) 0 - 2
 
