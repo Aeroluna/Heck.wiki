@@ -119,8 +119,8 @@ Basic settings (see full list below):
     * `"_notesLeftEnabled"`: (bool)
     * `"_failEnabled"`: (bool)
 
-[Counters+ Wiki for full property list](https://github.com/NuggoDEV/CountersPlus/wiki/For-Developers#heck-integration)\
-- This includes things like HUD offsets, size, colours, etc.
+Full property list with things like HUD offsets, size, colours, etc:\
+[Counters+ Wiki](https://github.com/NuggoDEV/CountersPlus/wiki/For-Developers#heck-integration)
 
 ## UITweaks
 All available settings:
@@ -159,5 +159,5 @@ Common settings:
 > If you don't want any random "big note jumpscares", it's a good idea to assign all notes a scale value of `[1,1,1]` using Noodle directly.
 
 
-Significantly more settings and default values are listed below:\
+Significantly more settings and all default values:\
 [NoteTweaks Wiki](https://github.com/TheBlackParrot/NoteTweaks/wiki/Settings-Setter)
