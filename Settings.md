@@ -101,8 +101,7 @@ These settings are implemented by Heck by default.
     * `"_forceZenModeWalls"`: (bool)
 
 # Other Mods
-There are a handful of other mods with support for Settings Setter as well.
-
+There are a handful of other mods with support for Settings Setter as well.\
 Main properties for these will be provided here, and the full list of available settings will be linked alongside if required.
 
 ## Counters+
@@ -120,7 +119,7 @@ Basic settings (see full list below):
     * `"_notesLeftEnabled"`: (bool)
     * `"_failEnabled"`: (bool)
 
-[Counters+ Wiki for full property list](https://github.com/NuggoDEV/CountersPlus/wiki/For-Developers#heck-integration)
+[Counters+ Wiki for full property list](https://github.com/NuggoDEV/CountersPlus/wiki/For-Developers#heck-integration)\
 - This includes things like HUD offsets, size, colours, etc.
 
 ## UITweaks
@@ -133,3 +132,32 @@ All available settings:
     * `"_progressEnabled"`: (bool)
 
 [UITweaks Wiki](https://github.com/Exomanz/UITweaks/wiki/IV.-Heck-Integration-(Mapping))
+
+## NoteTweaks
+Common settings:
+* `"_noteTweaks"`
+    * `"_enabled"`: (bool)
+    * `"_enableBombOutlines"`: (bool)
+    * `"_enableNoteOutlines"`: (bool)
+    * `"_enableAccDot"`: (bool)
+    * `"_enableDots"`: (bool)
+    * `"_enableChainDots"`: (bool)
+    * `"_fixDotsIfNoodle"`: (bool)
+    * `"_enableFog"`: (bool)
+    * `"_enableHeightFog"`: (bool)
+    * `"_noteScaleX"`: (float)
+    * `"_noteScaleY"`: (float)
+    * `"_noteScaleZ"`: (float)
+    * `"_arrowScaleX"`: (float)
+    * `"_arrowScaleY"`: (float)
+    * `"_dotScaleX"`: (float)
+    * `"_dotScaleY"`: (float)
+    * `"_linkScale"`: (float)
+    * `"_bombScale"`: (float)
+
+> **NOTE:** Noodle will override any scaling options set by NoteTweaks or BS+\
+> If you don't want any random "big note jumpscares", it's a good idea to assign all notes a scale value of `[1,1,1]` using Noodle directly.
+
+
+Significantly more settings and default values are listed below:\
+[NoteTweaks Wiki](https://github.com/TheBlackParrot/NoteTweaks/wiki/Settings-Setter)
