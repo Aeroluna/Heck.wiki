@@ -1,12 +1,1 @@
-  * [Home](Home)
-  * [Objects (Notes/Obstacles)](Objects)
-  * [Events](Events)
-  * [Environment](Environment)
-    * [User Shared Environments](EnvironmentJSONS)
-  * [Settings](Settings)
-  * [Animation](Animation)
-    * [Properties](AnimationProperties)
-    * [Modifiers](Modifiers)
-  * [ReLoader](ReLoader)
-  * [Changelog](Changelog)
-  * [Upgrading from V2 to V3](V2ToV3)
+DOCUMENTATION HAS MOVED, PLEASE VISIT [https://heck.aeroluna.dev/](https://heck.aeroluna.dev/) INSTEAD.
